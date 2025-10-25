@@ -1,0 +1,2 @@
+python -m wikiextractor --json --processes 8 --output .\wiki_dumps\zh\extracted\20251023 .\wiki_dumps\zh\20251020\zhwiki-latest-pages-articles.xml.bz2
+wikiextractor ./wiki_dumps/zh/20251020/zhwiki-latest-pages-articles.xml.bz2 --json --output ./wiki_dumps/zh/extracted/20251020 --processes 8
